@@ -1,0 +1,24 @@
+{
+  "name": "mastoor",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "deploy": "astro build && wrangler deploy"
+  },
+  "dependencies": {
+    "@fontsource/amiri": "^5.3.1",
+    "@fontsource/ibm-plex-sans-arabic": "^5.3.1",
+    "@portabletext/to-html": "^6.0.0",
+    "@sanity/client": "^8.18.0",
+    "astro": "^7.5.2"
+  },
+  "devDependencies": {
+    "wrangler": "^4.176.2"
+  }
+}
